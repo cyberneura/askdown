@@ -90,6 +90,15 @@ Options and their `label` / `value` must be strings. Quote anything YAML reads a
 `did not match any variant of untagged enum ChoiceOption`. Quote such a `default` too: it is not
 refused, but `default: yes` becomes `"true"` and silently preselects nothing.
 
+In a plain YAML value, a space followed by `#` starts a comment. For example,
+`question: Merge PR #291?` is read as `Merge PR`. Quote the full value to keep the
+number (`question: "Merge PR #291?"`).
+
+When a YAML value contains a code block fenced with backticks, use more backticks
+in the outer `askdown` fence than in the longest inner closing fence. For example,
+wrap a snippet that closes with three backticks in a four-backtick `askdown` fence.
+An inner closing fence of the same length or longer can leave later YAML fields unread.
+
 Paths: in the Markdown prose a destination is a URL (`shots/my%20layout.png`); in YAML
 `src` it is a plain path (`shots/my layout.png`). Only files in the Markdown file's
 directory and below are served, so keep the media next to the file.
