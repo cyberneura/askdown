@@ -723,8 +723,10 @@ async function load() {
   );
 }
 
-form.addEventListener("submit", async (event) => {
-  event.preventDefault();
+// A form with a single text field can submit on Enter even without a submit button.
+form.addEventListener("submit", (event) => event.preventDefault());
+
+submitButton.addEventListener("click", async () => {
   submitButton.disabled = true;
   statusLine.textContent = "";
   try {
