@@ -1,0 +1,4 @@
+menu:
+  - title: Build and install locally
+    shell: cargo install --path crates/askdown-cli --locked --force
+    help: Build Askdown from this checkout and replace the binary in Cargo's bin directory.
