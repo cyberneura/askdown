@@ -14,6 +14,22 @@ Questions can be multiple choice (text or pictures), free text, a point on an
 image or a video frame, a freehand drawing, a colour, or a span of an audio or
 video file.
 
+![Choosing a header picture, then clicking where a button should go on a page](docs/images/demo.gif)
+
+## What it can do
+
+**[See every feature with screenshots →](docs/features.md)**
+
+- **Markdown around the questions.** The agent explains the situation with headings, links, pictures, video and
+  code blocks, and puts the questions in between.
+- **Choose from pictures or videos.** Options can be pictures or clips, not only text.
+- **Click a point.** On a picture or a video frame; the answer is the position (and the time, for video).
+- **Draw.** A pen over a picture or on a blank sheet; the drawing is saved as a PNG file.
+- **Mark a part of audio or video.** Start and end in seconds, with a button to play just that part.
+- **Pick a colour.** The answer is `#rrggbb`.
+- **Answers as JSON and in the file.** Running it again starts from the last answers.
+- **Exit codes for scripts.** Answered, error, closed or timed out.
+
 ## Install
 
 On macOS (Apple Silicon), through Homebrew:
@@ -164,6 +180,7 @@ Installing the skill does not install askdown; see [Install](#install) for that.
 ```
 crates/askdown-core   parsing, answer write-back, Markdown rendering (no IO)
 crates/askdown-cli    the askdown binary: command line + Tauri window (ui/)
+docs/                 features.md (every feature with screenshots) and its images
 examples/             sample question files
 skills/               the agent skill (SKILL.md)
 ```
